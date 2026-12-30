@@ -11,7 +11,7 @@ html, body {
     align-items: center;
     flex-direction: column;
     background-color: #1C1C1C;
-    font-family: "Source Sans 3", sans-serif;;
+    font-family: "Source Sans 3", sans-serif;
 }
 
 header {
@@ -21,6 +21,7 @@ header {
     border-bottom: 1px solid #C6C6C6;
     background-color: white;
     padding: 5px 0;
+    border-radius: 5px 5px 0 0;
 }
 
 #logo-img {
@@ -70,6 +71,7 @@ header {
     background-color: white;
     padding: 10px 0 10px 10px;
     box-sizing: border-box;
+    border-radius: 0 0 5px 5px;
 }
 
 .buttons {
