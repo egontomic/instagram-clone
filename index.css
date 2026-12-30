@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+}
+
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #1C1C1C;
+    font-family: "Source Sans 3", sans-serif;;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #C6C6C6;
+    background-color: white;
+    padding: 5px 0;
+}
+
+#logo-img {
+    width: 100px;
+    margin-left: 10px;
+}
+
+.avatar-img {
+    width: 34px;
+    height: 34px;
+    margin: 0 10px;
+    border-radius: 50%;
+}
+
+/* Header of a post styling */
+
+.header-post {
+    display: flex;
+    background-color: white;
+    padding: 5px 0;
+}
+
+.header-text-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-text-wrapper h2 {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.header-text-wrapper p {
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.dimensions {
+    width: 375px;
+}
+
+/* Footer of a post styling */
+
+.footer-post {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px 0 10px 10px;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    width: 23px;
+}
+
+.btn:hover, .btn:focus {
+    opacity: 0.55;
+    transform: scale(1.1);
+}
+
+.likes {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.footer-post span {
+    font-weight: 700;
+}
